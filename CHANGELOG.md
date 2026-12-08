@@ -5,6 +5,7 @@ One heading per version. `scripts/check_versions.py` holds every manifest to the
 ## Unreleased
 
 - Rename the plugin and skill to `ffroliva-skills` and `sandbox-runbook`; keep the `sbx` CLI interface.
+- Parallel agents: installing and trusting an agent's hooks inside a box, with the `codex` box's measured contents (sbx 0.54.0 and 0.55.0).
 
 ## 0.1.0
 
