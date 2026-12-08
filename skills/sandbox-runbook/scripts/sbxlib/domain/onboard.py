@@ -18,10 +18,10 @@ TRUST_STEP = """## Pull requests from outside
 
 This repository is public, so contributors can open pull requests, and each is untrusted until a rule says otherwise.
 
-1. Create the read-only token: [the guide](https://github.com/ffroliva/skills/blob/master/skills/sandbox-runbook/docs/reference/github-token.md).
+1. Create the read-only token: [the guide](https://github.com/ffroliva/skills/blob/main/skills/sandbox-runbook/docs/reference/github-token.md).
 2. Set `trust_roles`, `trust_team` or `trust_logins` in the block above. No rule means every pull request is untrusted.
 3. Run `sbx_trust.py doctor --repo <owner/name>`. It names any permission the token lacks.
-4. For CI, copy the two workflows in the skill's `templates/`: [the recipe](https://github.com/ffroliva/skills/blob/master/skills/sandbox-runbook/docs/use-cases/contributor-prs.md#in-ci).
+4. For CI, copy the two workflows in the skill's `templates/`: [the recipe](https://github.com/ffroliva/skills/blob/main/skills/sandbox-runbook/docs/use-cases/contributor-prs.md#in-ci).
 """
 
 
